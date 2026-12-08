@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.bb/
+.env
+.env.*
+!.env.example
+!.env.sample
+*.log
+.DS_Store
+CONTEXT.md
